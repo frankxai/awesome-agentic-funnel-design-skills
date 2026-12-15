@@ -1,12 +1,10 @@
 <div align="center">
 
 <a href="https://www.frankx.ai/guides/agentic-web-architecture-2026">
-  <img src="assets/hero.jpg" alt="Awesome Agentic Funnel Design Skills" width="100%" />
+  <img src="assets/hero.jpg" alt="Awesome Agentic Funnel Design Skills — AEO/GEO @graph, SSRF-Safe Diagnostics, DemandSignal & Polar/Whop" width="100%" />
 </a>
 
-<h1>Awesome Agentic Funnel Design Skills</h1>
-
-<p><strong>AEO/GEO entity graphs, SSRF-safe readiness diagnostics, honest DemandSignal waitlists, and human-gated commerce.</strong></p>
+<br /><br />
 
 <p>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-111827?style=flat-square" alt="MIT License" /></a>
@@ -27,7 +25,13 @@ Every product page now serves two buyers: the human deciding whether to trust yo
 npx skills add frankxai/awesome-agentic-funnel-design-skills
 ```
 
-## Skills
+## Funnel Pipeline at a Glance
+
+<div align="center">
+  <img src="assets/architecture-infographic.jpg" alt="The Honest Agentic Funnel: AEO/GEO, Diagnostic, DemandSignal, and Human Commerce" width="100%" />
+</div>
+
+## Included Skills
 
 | Skill | What it builds | Verify |
 |---|---|---|
@@ -37,38 +41,7 @@ npx skills add frankxai/awesome-agentic-funnel-design-skills
 | **[`polar-whop-human-gated-commerce`](skills/polar-whop-human-gated-commerce/SKILL.md)** | Polar & Whop BYOK digital products with idempotent SHA-256 `RELEASE_MANIFEST.json` & human checkout gates | [Checklist](skills/polar-whop-human-gated-commerce/references/checklist.md) |
 | **[`autonomous-brand-org-ops`](skills/autonomous-brand-org-ops/SKILL.md)** | Lean `AGENTS.md`, `LOW_RISK_ALLOWLIST` + `FRANK_PATHS` fail-closed classifier & edge canaries | [Checklist](skills/autonomous-brand-org-ops/references/checklist.md) |
 
-## Specialist Roster
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="assets/characters/atlas-signal-scout.webp" width="76" alt="Atlas" /><br />
-      <strong>Atlas</strong><br />
-      <sub>AEO &amp; GEO Authority</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="assets/characters/piper-demand-strategist.webp" width="76" alt="Piper" /><br />
-      <strong>Piper</strong><br />
-      <sub>Diagnostic Lead Magnets</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="assets/characters/nova-customer-discovery.webp" width="76" alt="Nova" /><br />
-      <strong>Nova</strong><br />
-      <sub>Waitlist Signal Design</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="assets/characters/ledger-unit-economist.webp" width="76" alt="Ledger" /><br />
-      <strong>Ledger</strong><br />
-      <sub>Human-Gated Commerce</sub>
-    </td>
-  </tr>
-</table>
-</div>
-
-## Ecosystem & References
-
-Built for **Schema.org `@graph`**, **Cloudflare Workers**, **Next.js 16**, **Polar.sh**, and **Whop**:
+## Live References & Rubrics
 
 - **Live References:** [`frankx.ai/agent-ready`](https://www.frankx.ai/agent-ready) · [`frankx.ai/guides/agentic-web-architecture-2026`](https://www.frankx.ai/guides/agentic-web-architecture-2026) · [`docs.starlightintelligence.ai/agentic-web-standard`](https://docs.starlightintelligence.ai/agentic-web-standard)
 - **Rubric & Rankings:** [`rubrics/agent-readiness-2026-rubric.md`](rubrics/agent-readiness-2026-rubric.md) · [`rankings/agentic-funnel-architecture.md`](rankings/agentic-funnel-architecture.md)
