@@ -1,10 +1,10 @@
 <div align="center">
 
 <a href="https://www.frankx.ai/guides/agentic-web-architecture-2026">
-  <img src="assets/hero.jpg" alt="Awesome Agentic Funnel Design Skills — AEO/GEO @graph, SSRF-Safe Diagnostics, DemandSignal & Polar/Whop" width="100%" />
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank and a rust-coloured robot join two strips of metal under a lamp">
 </a>
 
-<br /><br />
+<h1>Awesome Agentic Funnel Design Skills</h1>
 
 <p>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-111827?style=flat-square" alt="MIT License" /></a>
@@ -55,3 +55,5 @@ node scripts/validate.mjs
 ```
 
 </details>
+
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
