@@ -41,6 +41,20 @@ npx skills add frankxai/awesome-agentic-funnel-design-skills
 | **[`polar-whop-human-gated-commerce`](skills/polar-whop-human-gated-commerce/SKILL.md)** | Polar & Whop BYOK digital products with idempotent SHA-256 `RELEASE_MANIFEST.json` & human checkout gates | [Checklist](skills/polar-whop-human-gated-commerce/references/checklist.md) |
 | **[`autonomous-brand-org-ops`](skills/autonomous-brand-org-ops/SKILL.md)** | Lean `AGENTS.md`, `LOW_RISK_ALLOWLIST` + `FRANK_PATHS` fail-closed classifier & edge canaries | [Checklist](skills/autonomous-brand-org-ops/references/checklist.md) |
 
+## External skills worth installing
+
+Maintained by others, checked 2026-12-29. We read the licence and sampled the skill files; we did not measure any marketing result.
+
+| Project | Licence | Reach for it when | Know before installing |
+| --- | --- | --- | --- |
+| [marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | You are improving signup, onboarding, pricing or paywall pages | The README carries disclosed sponsor listings |
+| [claude-seo](https://github.com/AgriciDaniel/claude-seo) | MIT | You need technical SEO, schema or hreflang checks | Some extensions call paid APIs; includes a hook |
+| [claude-blog](https://github.com/AgriciDaniel/claude-blog) | MIT | Several posts compete for one search intent | The paid data mode asks for approval first |
+| [claude-ads](https://github.com/AgriciDaniel/claude-ads) | MIT | You are auditing paid campaigns and budget maths | Runs a bundled Python package |
+| [seo-skills](https://github.com/everyinfra/seo-skills) | Apache-2.0 | You want SEO skills that come with their own test suite | Documented installer pipes curl to bash; includes a session hook |
+
+Skills that scrape personal profiles or post in bulk were left out.
+
 ## Live References & Rubrics
 
 - **Live References:** [`frankx.ai/agent-ready`](https://www.frankx.ai/agent-ready) · [`frankx.ai/guides/agentic-web-architecture-2026`](https://www.frankx.ai/guides/agentic-web-architecture-2026) · [`docs.starlightintelligence.ai/agentic-web-standard`](https://docs.starlightintelligence.ai/agentic-web-standard)
